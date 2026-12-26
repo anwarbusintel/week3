@@ -1,3 +1,5 @@
+GitHub repository: https://github.com/anwarbusintel/week3
+
 # Week 3 — Data Engineering with Apache Airflow · UrbanCart Retail
 
 **Deadline: Sunday 27 December 2026, 23:59 (Tashkent time).** Submit to the Telegram bot.
@@ -167,3 +169,4 @@ Your code is graded **automatically**, out of 100 points (the points of each tas
   the Postgres provider, psycopg2, pendulum, pandas). You don't need pandas this week.
 - AI tools are allowed for learning and help. You must be able to explain every line in the defense.
 - Questions: ask in the discussion group. Answers are shared with everyone.
+
