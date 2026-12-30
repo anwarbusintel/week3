@@ -75,12 +75,12 @@ def load_sales(conn, business_date: dt.date, batches: dict) -> None:
                     for row in batch.rows
                 ]
                 if values:
-                    from psycopg2.extras import execute_values
-                    execute_values(cur, """
+                    cur.executemany("""
                         INSERT INTO urbancart.sales_lines
                         (business_date, store_id, receipt_id, line_no, sold_at, sku,
-                         qty, unit_price, discount, amount, payment) VALUES %s
-                    """, values, page_size=1000)
+                         qty, unit_price, discount, amount, payment)
+                        VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+                    """, values)
                 if batch.rejects:
                     cur.executemany("""
                         INSERT INTO urbancart.rejects

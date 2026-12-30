@@ -1,0 +1,45 @@
+{
+  "business_date": "2026-12-10",
+  "expected_stores": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12"
+  ],
+  "loaded_stores": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12"
+  ],
+  "missing_stores": [],
+  "ignored_files": [],
+  "rows_loaded": 9179,
+  "rows_rejected": 79,
+  "duplicates": 2,
+  "rejects_by_reason": {
+    "BAD_DISCOUNT": 8,
+    "BAD_PRICE": 5,
+    "BAD_QTY": 22,
+    "BAD_TIMESTAMP": 6,
+    "UNKNOWN_SKU": 33,
+    "WRONG_DATE": 5
+  },
+  "net_amount": "706803806.07"
+}
